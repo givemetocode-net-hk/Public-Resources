@@ -10,8 +10,6 @@
 
 - **Telegram** ： 聯繫 官方客服 帳號(@givemetocode) 
 
-- **Email** ： 發 送 郵 件至官方客服信箱 (info@givemetocode.com) 
-
 ## 二、 購買與付款指引 
 
 在確認所需商品並準備下單時，請務必遵循以下結帳步驟： 
